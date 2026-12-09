@@ -1,5 +1,5 @@
 model_type: random_forest
-n_estimators: 50
-max_depth: 4
+n_estimators: 150
+max_depth: 12
 test_size: 0.2
 random_state: 42
