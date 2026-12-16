@@ -100,3 +100,5 @@
 18. **Pourquoi mêmes variables qu'à l'entraînement :** Tout écart de nom ou d'absence de colonne casse le transformateur/pipeline ou dégrade la prédiction.
 19. **Risques si le LLM invente une caractéristique :** Une valeur inventée modifie artificiellement le prix estimé et donne une fausse assurance sur la fiabilité de l'estimation.
 20. **Intérêt et limites d'un LLM local :** Intérêt : pas de clé API externe, pas d'envoi des requêtes vers un cloud tiers, exécution hors ligne après téléchargement. Limites : consommation RAM/disque, latence plus élevée sans GPU, et capacité d'extraction parfois inférieure à un modèle plus gros sur des formulations ambiguës.
+
+- **Ollama arr?t? (v?rifi?) :** `Impossible de traiter la demande : HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("[WinError 10061] Aucune connexion n?a pu ?tre ?tablie car l?ordinateur cible l?a express?ment refus?e"))`
