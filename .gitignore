@@ -1,0 +1,8 @@
+﻿.venv/
+TP7_HousePrice_AI/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+models/*.joblib

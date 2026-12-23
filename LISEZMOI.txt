@@ -1,0 +1,12 @@
+Atelier 9 - HousePrice AI : fichiers a ajouter a votre projet de l'atelier 8
+==========================================================================
+Contenu (a copier a la RACINE de votre projet, sans ecraser vos fichiers app/schemas.py, app/nlp.py, app/main.py) :
+
+  app/rules.py, app/api.py, app/evaluate.py
+  tests/conftest.py, tests/test_extraction.py, tests/test_api.py, tests/test_evaluate.py
+  eval/messages.jsonl
+  pytest.ini, ruff.toml, requirements-ci.txt, requirements-api.txt
+  Dockerfile, .dockerignore
+  .github/workflows/ci.yml
+
+Les etapes sont decrites dans le document de l'atelier.
