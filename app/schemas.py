@@ -1,4 +1,6 @@
-﻿from pydantic import BaseModel, ConfigDict, Field
+﻿from pydantic import BaseModel, ConfigDict, Field, field_validator
+
+from app.rules import is_allowed_neighborhood
 
 
 class HouseFeatures(BaseModel):
@@ -10,3 +12,13 @@ class HouseFeatures(BaseModel):
     age_years: float | None = Field(default=None, ge=0, le=200)
     distance_center_km: float | None = Field(default=None, ge=0)
     neighborhood: str | None = None
+
+    @field_validator("neighborhood")
+    @classmethod
+    def validate_neighborhood(cls, value: str | None) -> str | None:
+        if value is None:
+            return None
+        cleaned = value.strip()
+        if not is_allowed_neighborhood(cleaned):
+            raise ValueError(f"Quartier non autorisé : {value}")
+        return cleaned
